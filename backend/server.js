@@ -49,7 +49,6 @@ app.delete("/:id", async (req, res) => {
   }
 });
 
-// GET one user by ID (for edit pre-fill, optional)
 app.get("/:id", async (req, res) => {
   try {
     const user = await User.findById(req.params.id);
